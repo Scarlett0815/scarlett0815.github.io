@@ -19,6 +19,7 @@ I am a third-year Ph.D. student in the **Computer Science and Engineering Depart
 [[CV]](https://scarlett0815.github.io/resume.pdf)
 
 # Publications
+**[ASPLOS’27]** Adaptive Hybrid Quantum Computing Paradigm for Fault-Tolerant Neutral Atom Architectures. **Jixuan Ruan**, Hezi Zhang, Xiang Fang, Hyeongrak Choi, Yongshan Ding, Ang Li, Jason Cong, Yufei Ding<br>
 **[HPCA’27]** Factorize to Parallelize: Unlocking Motion Concurrency in Neutral-Atom Architectures. **Jixuan Ruan**, Zhuo Chen, Keyi Yin, Hezi Zhang, Xiang Fang, Hengyun Zhou, Shengtao Wang, Yufei Ding<br>
 **[NEURIPS'26]** Qubrio: High-Performance Quantum Compilation via Multi-Agent LLM Collaboration. **Jixuan Ruan**, Zhuo Cui, Zhengding Hu, Zhongkai Yu, Xiang Fang, Yue Guan, Jason Ludmir, Phillip Weinberg, XiuZhe Luo, Shengtao Wang, Sonia Lopez Alarcon, Hezi Zhang, Yufei Ding<br>
 **[NEURIPS'26]** FlashEvolve: Accelerating Agent Self-Evolution with Asynchronous Stage Orchestration. Zhengding Hu, Mingge Lu, Zhen Wang, **Jixuan Ruan**, Chang Chen, Zaifeng Pan, Yue Guan, Ruiyi Wang, Zhongkai Yu, Chao Zhang, Yufei Ding<br>
